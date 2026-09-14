@@ -1,0 +1,144 @@
+
+# Byte-compiled / optimized / DLL files
+# C extensions
+# Celery stuff
+# CodeBeaver reports and artifacts
+# Cython debug symbols
+# Distribution / packaging
+# Django stuff:
+# Environments
+# Flask stuff:
+# IPython
+# Installer logs
+# Jupyter Notebook
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+# PyBuilder
+# PyCharm
+# PyInstaller
+# Pyre type checker
+# Rope project settings
+# SageMath parsed files
+# Scrapy stuff:
+# Sphinx documentation
+# Spyder project settings
+# Translations
+# Unit test / coverage reports
+# VS Code
+# exclude pdf, mp3
+# extras
+# macOS
+# mkdocs documentation
+# mypy
+# pdm
+# pipenv
+# poetry
+# pyenv
+# pytype static type analyzer
+*$py.class
+**/__pycache__/
+*.cover
+*.egg
+*.egg-info/
+*.google-cookie
+*.html
+*.log
+*.manifest
+*.mo
+*.mp3
+*.pdf
+*.pot
+*.py,cover
+*.py[cod]
+*.pyc
+*.python-version
+*.sage.py
+*.so
+*.spec
+*.sqlite
+.DS_Store
+.DS_Store?
+.Python
+._*
+.cache
+.codebeaver
+.conda/
+.coverage
+.coverage.*
+.dmypy.json
+.eggs/
+.env
+.hypothesis/
+.idea
+.idea/
+.installed.cfg
+.ipynb_checkpoints
+.mypy_cache/
+.nox/
+.pdm.toml
+.pybuilder/
+.pyre/
+.pytest_cache/
+.python-version
+.pytype/
+.ropeproject
+.ruff_cache/
+.scrapy
+.spyderproject
+.spyproject
+.tox/
+.venv
+.venv/
+.vscode/
+.webassets-cache
+/site
+ENV/
+MANIFEST
+Pipfile.lock
+__pycache__/
+__pypackages__/
+build/
+cache/
+celerybeat-schedule
+celerybeat.pid
+cover/
+coverage.xml
+cython_debug/
+db.sqlite3
+db.sqlite3-journal
+dev.ipynb
+develop-eggs/
+dist/
+dmypy.json
+docs/_build/
+docs/build/
+docs/source/_static/
+docs/source/_templates/
+downloads/
+eggs/
+env.bak/
+env/
+examples/**/result.csv
+examples/**/result.json
+examples/graph_examples/ScrapeGraphAI_generated_graph
+htmlcov/
+instance/
+ipython_config.py
+lib/
+lib64/
+local_settings.py
+main.py
+nosetests.xml
+parts/
+pdm.lock
+pip-delete-this-directory.txt
+pip-log.txt
+poetry.lock
+profile_default/
+run_smart_scraper.py
+sdist/
+share/python-wheels/
+target/
+var/
+venv.bak/
+venv/
+wheels/
